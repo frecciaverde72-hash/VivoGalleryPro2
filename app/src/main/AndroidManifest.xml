@@ -43,32 +43,3 @@
     </application>
 
 </manifest>
-= activeFormat == PhotoFormat.ALL || photo.format == activeFormat
-            val matchAlbum = when (activeAlbum) {
-                "Tutti" -> true
-                "Preferiti" -> photo.isFavorite
-                else -> photo.albumName == activeAlbum
-            }
-            matchFmt && matchAlbum
-        }
-    }
-
-    Scaffold(
-        containerColor = VivoDarkBg,
-        snackbarHost = { SnackbarHost(snackbarHostState) },
-        topBar = {
-            TopAppBar(
-                colors = TopAppBarDefaults.topAppBarColors(containerColor = VivoSurface),
-                title = {
-                    Column {
-                        Row(verticalAlignment = Alignment.CenterVertically) {
-                            Text("vivo Galleria", fontWeight = FontWeight.Bold, fontSize = 18.sp)
-                            Spacer(Modifier.width(8.dp))
-                            Text(
-                                text = "ZEISS LAB",
-                                fontSize = 10.sp,
-                                fontWeight = FontWeight.Bold,
-                                color = Color(0xFF38BDF8),
-                                modifier = Modifier
-                                    .background(VivoZeiss.copy(alpha = 0.25f), RoundedCornerShape(6.dp))
-                                    .padding(horizontal = 6.dp, vertical 
